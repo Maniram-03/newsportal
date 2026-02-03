@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f4f4;
+}
+
+/* Header */
+.header {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 20%;
+  background: #fff;
+  padding: 15px;
+}
+
+.sidebar h3 {
+  margin-top: 0;
+}
+
+.sidebar a {
+  display: block;
+  text-decoration: none;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.sidebar a:hover {
+  color: #ff6600;
+}
+
+/* Content */
+.content {
+  width: 80%;
+  padding-left: 20px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #ff6600;
+}
+
+/* Hover Effect */
+.card .excerpt {
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 14px;
+}
+
+.card:hover .excerpt {
+  opacity: 1;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.pagination a {
+  text-decoration: none;
+  padding: 8px 12px;
+  margin: 2px;
+  border: 1px solid #ccc;
+  color: #333;
+}
+
+.pagination a.active,
+.pagination a:hover {
+  background: #ff6600;
+  color: white;
+}
+
+/* Footer */
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .content {
+    width: 100%;
+    padding-left: 0;
+  }
+
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily News Portal</title>
+    <style>
+      body { font-family: sans-serif; margin: 0; background: #f4f4f4; }
+      .header { background: #333; color: white; padding: 20px; text-align: center; }
+      .layout { display: flex; padding: 20px; gap: 20px; }
+      .sidebar { width: 200px; background: white; padding: 15px; border-radius: 8px; }
+      .sidebar a { display: block; padding: 10px; color: #333; text-decoration: none; border-bottom: 1px solid #eee; }
+      .sidebar a:hover { background: #ff6600; color: white; }
+      .content { flex: 1; }
+      .featured { background: #fff3e0; padding: 20px; border-left: 6px solid #ff6600; margin-bottom: 20px; }
+      .cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+      .card { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+      footer { text-align: center; padding: 20px; color: #777; }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <h1>Daily News Portal</h1>
+      <p>Your trusted news source 2026</p>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <h3>Categories</h3>
+        <a href="world.html">World</a>
+        <a href="politics.html">Politics</a>
+        <a href="business.html">Business</a>
+        <a href="tech.html">Technology</a>
+        <a href="sports.html">Sports</a>
+      </aside>
+      <main class="content">
+        <section class="featured">
+          <h2>Featured Article</h2>
+          <p>Global trade agreements reach a turning point today.</p>
+        </section>
+        <div class="cards">
+          <div class="card"><h3>Latest Tech</h3><p>AI breakthroughs continue.</p></div>
+          <div class="card"><h3>Market News</h3><p>Stocks are rising.</p></div>
+          <div class="card"><h3>Live Sports</h3><p>Final scores are in.</p></div>
+        </div>
+      </main>
+    </div>
+    <footer>&copy; 2026 Daily News Portal</footer>
+  </body>
+</html>
